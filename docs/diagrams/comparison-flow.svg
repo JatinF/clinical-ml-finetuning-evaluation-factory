@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620">
+  <rect width="1040" height="620" fill="#f4f7fb"/>
+  <rect width="1040" height="72" fill="#101820"/>
+  <text x="32" y="36" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="22">Administrative routing study</text>
+  <text x="32" y="58" fill="#c5d0da" font-family="Segoe UI, sans-serif" font-size="13">Synthetic clerk notes · not a coverage decision</text>
+  <rect x="36" y="100" width="968" height="72" rx="8" fill="#d9e3ec"/>
+  <rect x="32" y="96" width="968" height="72" rx="8" fill="#ffffff" stroke="#e1e8ef"/>
+  <text x="52" y="128" fill="#1e3a5f" font-family="Segoe UI, sans-serif" font-size="16">SYN-DS-ADMIN-001 · seed 11</text>
+  <text x="52" y="152" fill="#5c6b7a" font-family="Segoe UI, sans-serif" font-size="14">600 train notes · 200 in-domain · 200 synonym drift · 40 adaptation notes</text>
+  <line x1="520" y1="168" x2="520" y2="196" stroke="#8aa0b5" stroke-width="2"/>
+  <polygon points="514,196 526,196 520,206" fill="#8aa0b5"/>
+  <rect x="36" y="214" width="230" height="110" rx="8" fill="#d9e3ec"/>
+  <rect x="32" y="210" width="230" height="110" rx="8" fill="#ffffff" stroke="#e1e8ef"/>
+  <text x="48" y="246" fill="#102033" font-family="Segoe UI, sans-serif" font-size="15">TF-IDF logreg</text>
+  <text x="48" y="272" fill="#5c6b7a" font-family="Segoe UI, sans-serif" font-size="13">Classical baseline</text>
+  <text x="48" y="294" fill="#1f7a4d" font-family="Segoe UI, sans-serif" font-size="13">Trained on 600 notes</text>
+  <rect x="282" y="214" width="230" height="110" rx="8" fill="#d9e3ec"/>
+  <rect x="278" y="210" width="230" height="110" rx="8" fill="#ffffff" stroke="#e1e8ef"/>
+  <text x="294" y="246" fill="#102033" font-family="Segoe UI, sans-serif" font-size="15">Prompt lexicon</text>
+  <text x="294" y="272" fill="#5c6b7a" font-family="Segoe UI, sans-serif" font-size="13">Phrase rules only</text>
+  <text x="294" y="294" fill="#5c6b7a" font-family="Segoe UI, sans-serif" font-size="13">No parameter update</text>
+  <rect x="528" y="214" width="230" height="110" rx="8" fill="#d9e3ec"/>
+  <rect x="524" y="210" width="230" height="110" rx="8" fill="#ffffff" stroke="#e1e8ef"/>
+  <text x="540" y="246" fill="#102033" font-family="Segoe UI, sans-serif" font-size="15">Frozen linear</text>
+  <text x="540" y="272" fill="#5c6b7a" font-family="Segoe UI, sans-serif" font-size="13">Seed-generated weights</text>
+  <text x="540" y="294" fill="#9b2c2c" font-family="Segoe UI, sans-serif" font-size="13">Weights stay fixed</text>
+  <rect x="774" y="214" width="230" height="110" rx="8" fill="#d9e3ec"/>
+  <rect x="770" y="210" width="230" height="110" rx="8" fill="#ffffff" stroke="#e1e8ef"/>
+  <text x="786" y="246" fill="#102033" font-family="Segoe UI, sans-serif" font-size="15">NumPy LoRA</text>
+  <text x="786" y="272" fill="#5c6b7a" font-family="Segoe UI, sans-serif" font-size="13">Rank 4 on the frozen map</text>
+  <text x="786" y="294" fill="#9a6700" font-family="Segoe UI, sans-serif" font-size="13">40 synonym notes</text>
+  <line x1="520" y1="320" x2="520" y2="352" stroke="#8aa0b5" stroke-width="2"/>
+  <polygon points="514,352 526,352 520,362" fill="#8aa0b5"/>
+  <rect x="36" y="374" width="968" height="120" rx="8" fill="#d9e3ec"/>
+  <rect x="32" y="370" width="968" height="120" rx="8" fill="#ffffff" stroke="#e1e8ef"/>
+  <text x="52" y="404" fill="#1e3a5f" font-family="Segoe UI, sans-serif" font-size="16">Adoption rule</text>
+  <text x="52" y="432" fill="#102033" font-family="Segoe UI, sans-serif" font-size="14">Adopt the fine-tune only if in-domain macro-F1 beats the classical model by 0.02</text>
+  <text x="52" y="456" fill="#102033" font-family="Segoe UI, sans-serif" font-size="14">and drift macro-F1 is not worse by more than 0.02. Otherwise keep the classical model.</text>
+  <text x="32" y="540" fill="#5c6b7a" font-family="Segoe UI, sans-serif" font-size="13">Scores are in benchmarks/latest.json. PyTorch, PEFT, and Hugging Face were not used.</text>
+  <text x="32" y="568" fill="#5c6b7a" font-family="Segoe UI, sans-serif" font-size="13">Deployment decision: NO-GO. The endpoint returns an administrative draft only.</text>
+</svg>

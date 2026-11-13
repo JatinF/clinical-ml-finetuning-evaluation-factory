@@ -1,0 +1,37 @@
+# applied: false
+# kubectl apply was not run. This manifest is a sketch for a later environment.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: clinical-ml-finetuning-evaluation-factory
+  labels:
+    app: admin-factory
+    applied: "false"
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: admin-factory
+  template:
+    metadata:
+      labels:
+        app: admin-factory
+    spec:
+      containers:
+        - name: api
+          image: clinical-ml-finetuning-evaluation-factory:ci
+          ports:
+            - containerPort: 8000
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: clinical-ml-finetuning-evaluation-factory
+  labels:
+    applied: "false"
+spec:
+  selector:
+    app: admin-factory
+  ports:
+    - port: 80
+      targetPort: 8000

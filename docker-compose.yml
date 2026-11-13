@@ -1,0 +1,6 @@
+# Not started on the workstation. Docker was not used to build or run this file locally.
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
