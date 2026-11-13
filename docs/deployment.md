@@ -22,4 +22,4 @@ Docker and kubectl were not used. `deploy/k8s/factory.yaml` is marked `applied: 
 
 `.github/workflows/security.yml` runs `scripts/reject_private_keys.py`.
 
-Actions run ids are not in the first commit. They are recorded after the jobs finish.
+On commit `ae50190`, ci run [43381220366](https://github.com/JatinF/clinical-ml-finetuning-evaluation-factory/actions/runs/43381220366) succeeded. Job conclusions were success for test (check run 131739176384) and docker-build (check run 131739175985). Security run [43381220215](https://github.com/JatinF/clinical-ml-finetuning-evaluation-factory/actions/runs/43381220215) succeeded. The scan job was check run 131739175574. Annotation lists for those three check runs returned `[]`. The image build ran on the runner. This workstation did not build an image.

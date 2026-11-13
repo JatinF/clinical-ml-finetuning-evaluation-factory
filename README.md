@@ -97,7 +97,9 @@ Deployment decision: **NO-GO**.
 
 The in-domain F1 of 1.0 is the synthetic phrase design, not a claim about clinical text. Drift F1 for LoRA is high because the adaptation notes and the drift notes share phrases. The adoption rule still refuses the swap, because the primary slice gets worse.
 
-Docker and kubectl were not used here. GitHub Actions `docker-build` is the image proof once that job is green. PyTorch was not installed. No hosted training job ran. MLflow uses a SQLite URI when a test or caller passes one. The database file is gitignored.
+Docker and kubectl were not used here. The image proof is the GitHub Actions `docker-build` job, which builds the image and runs `docker compose config` without starting the stack. PyTorch was not installed. No hosted training job ran. MLflow uses a SQLite URI when a test or caller passes one. The database file is gitignored.
+
+On commit `ae50190`, GitHub Actions run [43381220366](https://github.com/JatinF/clinical-ml-finetuning-evaluation-factory/actions/runs/43381220366) succeeded. The jobs were test (check run 131739176384) and docker-build (check run 131739175985). Security run [43381220215](https://github.com/JatinF/clinical-ml-finetuning-evaluation-factory/actions/runs/43381220215) succeeded. The scan job was check run 131739175574. Annotation lists for those three check runs returned `[]`.
 
 This repository was written in a Grok Build session. See [docs/ai-sdlc.md](docs/ai-sdlc.md).
 
