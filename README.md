@@ -101,8 +101,6 @@ Docker and kubectl were not used here. The image proof is the GitHub Actions `do
 
 On commit `ae50190`, GitHub Actions run [43381220366](https://github.com/JatinF/clinical-ml-finetuning-evaluation-factory/actions/runs/43381220366) succeeded. The jobs were test (check run 131739176384) and docker-build (check run 131739175985). Security run [43381220215](https://github.com/JatinF/clinical-ml-finetuning-evaluation-factory/actions/runs/43381220215) succeeded. The scan job was check run 131739175574. Annotation lists for those three check runs returned `[]`.
 
-This repository was written in a Grok Build session. See [docs/ai-sdlc.md](docs/ai-sdlc.md).
-
 ## License
 
 MIT. Copyright 2026 Jatinder Singh.
