@@ -103,6 +103,15 @@ On commit `ae50190`, GitHub Actions run [43381220366](https://github.com/JatinF/
 
 This repository was written in a Grok Build session. See [docs/ai-sdlc.md](docs/ai-sdlc.md).
 
+### To reach GO
+
+Each item is a gate this repository has not passed yet. Tick it only with a recorded run.
+
+- [ ] Evaluate on text that does not share phrases with the training notes.
+- [ ] Install PyTorch and run the LoRA comparison on a real training job.
+- [ ] Start the stack with docker compose and on a Kubernetes cluster, not just a config check.
+- [ ] Keep the adoption rule: the swap only happens when the primary slice does not get worse.
+
 ## License
 
 MIT. Copyright 2026 Jatinder Singh.
