@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620" role="img">
+  <title>Administrative routing study: four models and one adoption rule</title>
   <rect width="1040" height="620" fill="#f4f7fb"/>
   <rect width="1040" height="72" fill="#101820"/>
   <text x="32" y="36" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="22">Administrative routing study</text>
